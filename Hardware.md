@@ -13,7 +13,7 @@
 
  **DHT** - read humidity and temperature;
  **RTC** - real time clock;
- **BMP **- read pressure and temperature;
+ **BMP** - read pressure and temperature;
  **LCD2004** - big character display;
  **Button** - for changing mode or sleep;
  **ATMEGA** - main MCU (micro controller unit);
