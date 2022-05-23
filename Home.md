@@ -2,7 +2,7 @@
 
 ***
 ## Pages list
-* Hardware.
+* [Hardvare](https://github.com/Wolodia-M/MeteoClock/wiki/Hardvare).
 * Building project.
 * Changing settings.
 * About code structure.
