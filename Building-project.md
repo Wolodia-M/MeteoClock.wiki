@@ -11,7 +11,7 @@ To compile and upload this project you need:
 ***
 
 ### Steps to compile
-1. Make the hardware part.
+1. Connect modules to arduino.
 2. Setup VS Code and Platform IO.
 3. Import this project to Platform IO.
 4. Make sure that you have internet connection to download libraries.
