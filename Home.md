@@ -2,6 +2,9 @@
 
 ***
 ## Pages list
-* 
+* Building project.
+* Changing settings.
+* About.
 
-
+***
+### Created by WolodiaM
