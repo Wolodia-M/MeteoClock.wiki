@@ -11,7 +11,7 @@
 
 ***
 
-**DHT** - read humidity and temperature;
+**DHT** - read humidity and temperature\n;
 **RTC** - real time clock;
 **BMP **- read pressure and temperature;
 **LCD2004** - big character display;
