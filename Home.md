@@ -4,7 +4,6 @@
 ## Pages list
 * Building project.
 * Changing settings.
-* About.
+* About code structure.
 
 ***
-### Created by WolodiaM
