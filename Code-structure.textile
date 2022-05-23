@@ -1,0 +1,22 @@
+Code structure
+
+***
+
+code
+-include            (folder from platform io)
+-lib                (folder from platform io)
+-src                (folder with code)
+--bmp_func.h        (functions for bmp sensor)
+--rtc_func.h        (functions for rtc)
+--dht_func.h        (functions for dht sensor)
+--lcd.h             (functions for lcd)
+--charset.h         (charset for big numbers display)
+--debug.h           (debug functions)
+--numbers.h         (class for printing big numbers)
+--MeteoClock.h      (main config file for project)
+-main.cpp          (main project file)
+-test               (folder from platform io)
+-README.md          (GitHub readme file)
+-platformio.ini     (platform io configuration file)
+
+***
