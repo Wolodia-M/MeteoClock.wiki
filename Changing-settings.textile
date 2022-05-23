@@ -1,0 +1,48 @@
+Changing settings
+
+***
+
+Open file MeteoClock.h
+File content
+
+***
+
+// Defines
+#define INIT_DEL 10000 // delay for init text visible
+#define MAX_SCREAN 3   // screan numbers
+#define DHTTYPE DHT11  // dht tuypes
+#define NODEBUG        // debug options NODEBUG/CHARTEST/NUMBERTEST
+#define TEMPBMP        // NODATA/TEMPDHT/TEMPBMP/HUMDHT/PRESSBMP/SECOND, display in right down corner on main screan
+#define MILLIS         // HARDVARETIMER/MILLIS,  hardvare not work
+// pins
+#define DHTPIN 2 // pin for dht
+#define BTNPIN 3 // pin for button
+// pins for ds1302
+#define RST_C 9 // pin for rst/ce/cs pin from clock
+#define CLK_C 7 // pin for clk/sck/scl from clock
+#define DAT_C 8 // pin for dat/io/sda from clock
+// Libs
+...
+// Objects
+LiquidCrystal_I2C lcd(0x27, 20, 4);      // lcd object
+DHT dht(DHTPIN, DHTTYPE);                // dht object
+DS1302 rtc;                              // rtc object
+Adafruit_BMP085 bmp;                     // bmp object
+btnapi btn(BTNPIN, LOW_PULL, NORM_OPEN); // btn object
+DateTime now;
+...
+
+***
+
+INIT_TEXT - delay for text on initialization.
+DHTTYPE   - type of DHT sensor.
+NODEBUG   - debug options.
+TEMPBMP   - what will be displayed in right down corner.
+DHTPIN    - pin, to that is connected DHT sensor.
+BTNPIN    - pin, to that is connected button.
+pins for ds1302 - change only when connected ds1302 module.
+RST_C     - reset for rtc ds1302.
+CLK_C     - clock for rtc ds1302
+DAT_C     - data for rtc ds1302
+If you use another rtc you must change line "DS1302 rtc;" to "[name of class for you clock module] rtc;".
+Name for clock class you can find in library examples.
